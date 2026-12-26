@@ -310,7 +310,7 @@ $("#sheet").addEventListener("click",e=>{const r=e.target.closest("[data-inc]");
 $("#sheet").addEventListener("input",e=>{if(e.target.id==="memoIn"){N().memo=e.target.value;save()}});
 $("#inf").addEventListener("click",()=>{
   const sh=$("#sheet");sh.className="";
-  sh.innerHTML=`<div class="box info"><div class="bar"><button class="tb cl">✕ 閉じる</button></div><h3>情報</h3><p>本アプリは無償で提供されており、動作の保証やサポートは行っておりません。本アプリの利用により生じたいかなる損害についても、開発者の故意または重過失による場合を除き、開発者は一切の責任を負いません。</p><p>ノートなどのデータはブラウザーに依存しているため、閲覧履歴やCookieなどのデータを削除した場合、ノートのデータが消えます。また、思わぬ事で消える場合があります。</p></div>`;
+  sh.innerHTML=`<div class="box info"><div class="bar"><button class="tb cl">✕ 閉じる</button></div><h3>情報</h3><p>本アプリは無償で提供されており、動作の保証やサポートは行っておりません。本アプリの利用により生じたいかなる損害についても、開発者の故意または重過失による場合を除き、開発者は一切の責任を負いません。</p><p>ノートなどのデータはブラウザー内に保存されるため、閲覧履歴やCookie、サイトデータなどを削除すると消えることがあります。また、ブラウザーの仕様や空き容量不足などにより、予期せずデータが消去される場合もあります。</p></div>`;
   sh.hidden=false;
 });
 function openMemo(){
