@@ -314,7 +314,7 @@ $("#inf").addEventListener("click",()=>{
   sh.hidden=false;
 });
 function openMemo(){
-  const sh=$("#sheet");sh.className="top";も
+  const sh=$("#sheet");sh.className="top";
   sh.innerHTML=`<div class="box"><div class="hd"><span class="no">${N().no}</span><b>メモ（何の合計？）</b></div><textarea id="memoIn" lang="ja" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="例：今日の買い物、割り勘…"></textarea><button class="tb cl">完了</button></div>`;
   sh.hidden=false;const t=$("#memoIn");t.value=N().memo;t.focus();t.setSelectionRange(t.value.length,t.value.length);
 }
