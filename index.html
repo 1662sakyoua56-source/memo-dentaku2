@@ -310,11 +310,11 @@ $("#sheet").addEventListener("click",e=>{const r=e.target.closest("[data-inc]");
 $("#sheet").addEventListener("input",e=>{if(e.target.id==="memoIn"){N().memo=e.target.value;save()}});
 $("#inf").addEventListener("click",()=>{
   const sh=$("#sheet");sh.className="";
-  sh.innerHTML=`<div class="box info"><div class="bar"><button class="tb cl">✕ 閉じる</button></div><h3>情報</h3><p>本アプリは無償で提供されており、動作の保証やサポートは行っておりません。</p><p>本アプリの利用により生じたいかなる損害についても、開発者の故意または重過失による場合を除き、開発者は一切の責任を負いません。</p></div>`;
+  sh.innerHTML=`<div class="box info"><div class="bar"><button class="tb cl">✕ 閉じる</button></div><h3>情報</h3><p>本アプリは無償で提供されており、動作の保証やサポートは行っておりません。本アプリの利用により生じたいかなる損害についても、開発者の故意または重過失による場合を除き、開発者は一切の責任を負いません。</p><p>ノートなどのデータはブラウザーに依存しているため、閲覧履歴やCookieなどのデータを削除した場合、ノートのデータが消えます。また、思わぬ事で消える場合があります。</p></div>`;
   sh.hidden=false;
 });
 function openMemo(){
-  const sh=$("#sheet");sh.className="top";
+  const sh=$("#sheet");sh.className="top";も
   sh.innerHTML=`<div class="box"><div class="hd"><span class="no">${N().no}</span><b>メモ（何の合計？）</b></div><textarea id="memoIn" lang="ja" inputmode="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="例：今日の買い物、割り勘…"></textarea><button class="tb cl">完了</button></div>`;
   sh.hidden=false;const t=$("#memoIn");t.value=N().memo;t.focus();t.setSelectionRange(t.value.length,t.value.length);
 }
